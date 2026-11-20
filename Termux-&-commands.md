@@ -1,3 +1,4 @@
+```
 ====================================================================================================
  TERMUX KOMPLETT-SPICKZETTEL (ALLE WICHTIGEN BEFEHLE FÜR DEINE 3-CLOUD-INFRASTRUKTUR)
 ====================================================================================================
@@ -57,3 +58,4 @@
  ssh-keygen -lf datei.pub                 --> Zeigt den SHA256-Fingerprint eines Public Keys an
  curl -s ifconfig.me                      --> Zeigt deine aktuelle öffentliche IP-Adresse an
 ====================================================================================================
+```
