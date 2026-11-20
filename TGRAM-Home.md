@@ -31,8 +31,7 @@ Ziel des Projekts ist der Aufbau einer souveränen, mehrstufigen Entwickler- und
 3. Acton-CLI abschließen: Den lokalen Build von tools/acton in Termux fertigstellen (oder über GitHub Codespaces ausführen) und temporäre Build-Artefakte (target/) zur Speicherschonung bereinigen.
 
 Teil A: Architektur-Grafik (ASCII)
-
-text
+```text
 ====================================================================================================
  EBENE 1: EIGENE SOUVERÄNE ROOT-CLOUD (Nur dir gehörend / Lokal & Master-Control)
  Ordner: ~/storage/shared/InterBOxSpiderWeb/
@@ -74,6 +73,7 @@ text
   Lokaler & Testnet-Code            Bridge- & Validator-Backend           Live-Wallet, DEX & Launchpad
   (TGRAM / Acton / Testnet)         (Cloudflare / RPC / Server)           (DNS: A-Record -> IP, @ -> Root)
 ====================================================================================================
+```
 Verwende Code mit Vorsicht.
 
 Teil B: Vollständiges Verzeichnis & Status-Übersicht
